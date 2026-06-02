@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>章魚的失敗品</title>
+    <style>
+        /* 全域藍色調樣式 */
+        :root {
+            --bg-color: #0a192f;
+            --card-bg: #112240;
+            --text-main: #e6f1ff;
+            --text-sub: #8892b0;
+            --accent: #64ffda;
+            --blue-glow: #00b4d8;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* 主視覺區 */
+        header {
+            text-align: center;
+            padding: 80px 20px;
+            background: linear-gradient(180deg, #020c1b 0%, var(--bg-color) 100%);
+            border-bottom: 2px solid rgba(0, 180, 216, 0.2);
+        }
+
+        header h1 {
+            font-size: 3rem;
+            color: var(--blue-glow);
+            margin: 0 0 10px 0;
+            text-shadow: 0 0 10px rgba(0, 180, 216, 0.5);
+        }
+
+        header p {
+            color: var(--text-sub);
+            font-size: 1.1rem;
+            margin: 0;
+        }
+
+        /* 內容容器 */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* 分類標題 */
+        .section-title {
+            font-size: 1.5rem;
+            color: var(--text-main);
+            border-left: 4px solid var(--blue-glow);
+            padding-left: 10px;
+            margin-top: 40px;
+            margin-bottom: 20px;
+        }
+
+        /* 卡片網格 */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        /* 卡片樣式 */
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid rgba(0, 180, 216, 0.1);
+            border-radius: 8px;
+            padding: 20px;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--blue-glow);
+            box-shadow: 0 10px 20px rgba(0, 180, 216, 0.1);
+        }
+
+        .card h3 {
+            color: var(--text-main);
+            margin: 0 0 10px 0;
+            font-size: 1.2rem;
+        }
+
+        .card p {
+            color: var(--text-sub);
+            font-size: 0.9rem;
+            margin: 0 0 20px 0;
+            line-height: 1.4;
+        }
+
+        .card .link-text {
+            color: var(--blue-glow);
+            font-size: 0.85rem;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+        }
+
+        .card .link-text::after {
+            content: ' →';
+            margin-left: 5px;
+            transition: margin 0.2s;
+        }
+
+        .card:hover .link-text::after {
+            margin-left: 10px;
+        }
+
+        /* 頁尾 */
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--text-sub);
+            font-size: 0.9rem;
+            border-top: 1px solid rgba(0, 180, 216, 0.1);
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>章魚的失敗品</h1>
+        <p>歡迎來到我的藍色實驗室，這裡收集了各種測試與半成品。</p>
+    </header>
+
+    <div class="container">
+
+        <div class="section-title">GitHub Pages 實驗場</div>
+        <div class="grid">
+            
+            <a href="https://bhes109341-ui.github.io/website/" class="card" target="_blank">
+                <div>
+                    <h3>主網站 (Website)</h3>
+                    <p>專案的核心起點與主要呈現頁面。</p>
+                </div>
+                <span class="link-text">前往網站</span>
+            </a>
+
+            <a href="https://bhes109341-ui.github.io/mp3/" class="card" target="_blank">
+                <div>
+                    <h3>MP3 播放器</h3>
+                    <p>音樂相關的網頁功能測試與實作。</p>
+                </div>
+                <span class="link-text">前往網站</span>
+            </a>
+
+            <a href="https://bhes109341-ui.github.io/poke/" class="card" target="_blank">
+                <div>
+                    <h3>Poke 專案</h3>
+                    <p>互動式或寶可夢相關的實驗網頁。</p>
+                </div>
+                <span class="link-text">前往網站</span>
+            </a>
+
+            <a href="https://bhes109341-ui.github.io/123456789/" class="card" target="_blank">
+                <div>
+                    <h3>數字專案 (123456789)</h3>
+                    <p>數字、序列或特定邏輯的趣味測試。</p>
+                </div>
+                <span class="link-text">前往網站</span>
+            </a>
+
+            <a href="https://bhes109341-ui.github.io/automatic-disco/" class="card" target="_blank">
+                <div>
+                    <h3>Automatic Disco</h3>
+                    <p>充滿動感或自動化特效的視覺網頁。</p>
+                </div>
+                <span class="link-text">前往網站</span>
+            </a>
+
+            <a href="https://bhes109341-ui.github.io/LOVE/" class="card" target="_blank">
+                <div>
+                    <h3>LOVE 專案</h3>
+                    <p>浪漫、愛心特效或特定主題的網頁。</p>
+                </div>
+                <span class="link-text">前往網站</span>
+            </a>
+
+            <a href="https://bhes109341-ui.github.io/dice/" class="card" target="_blank">
+                <div>
+                    <h3>Dice 骰子</h3>
+                    <p>隨機數生成或線上擲骰子小工具。</p>
+                </div>
+                <span class="link-text">前往網站</span>
+            </a>
+
+            <a href="https://bhes109341-ui.github.io/art/" class="card" target="_blank">
+                <div>
+                    <h3>Art 藝術空間</h3>
+                    <p>視覺設計、網頁繪圖或美學實驗。</p>
+                </div>
+                <span class="link-text">前往網站</span>
+            </a>
+
+            <a href="https://bhes109341-ui.github.io/story/" class="card" target="_blank">
+                <div>
+                    <h3>Story 故事館</h3>
+                    <p>文字創作、互動式劇情或故事呈現。</p>
+                </div>
+                <span class="link-text">前往網站</span>
+            </a>
+
+        </div>
+
+        <div class="section-title">外部平台與管理</div>
+        <div class="grid">
+
+            <a href="https://sites.google.com/apps.ntpc.edu.tw/aldous109341/%E9%A6%96%E9%A0%81" class="card" target="_blank">
+                <div>
+                    <h3>Google 協作平台</h3>
+                    <p>位於新北市教育雲端的個人官方首頁。</p>
+                </div>
+                <span class="link-text">前往網站</span>
+            </a>
+
+            <a href="https://www.roblox.com/games/73424347923468/unnamed" class="card" target="_blank">
+                <div>
+                    <h3>Roblox 遊戲 (unnamed)</h3>
+                    <p>在 Roblox 上創作的神秘未命名遊戲地圖。</p>
+                </div>
+                <span class="link-text">進入遊戲</span>
+            </a>
+
+            <a href="https://github.com/bhes109341-ui/test/settings" class="card" target="_blank">
+                <div>
+                    <h3>GitHub 專案設定</h3>
+                    <p>（僅限本人）用於調整與管理測試專案的後台。</p>
+                </div>
+                <span class="link-text">前往後台</span>
+            </a>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 章魚的失敗品. 保留所有權利（或失敗的權利）。</p>
+    </footer>
+
+</body>
+</html>
